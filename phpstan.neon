@@ -1,0 +1,13 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 6
+    paths:
+        - src
+        - database
+    ignoreErrors:
+        # Views mit Paket-Namespace (moonshine-tier-prices::…) kennt Larastan im Plugin-Kontext nicht.
+        -
+            message: '#expects view-string\|null, string given#'
+            reportUnmatched: false
