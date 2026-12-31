@@ -4,6 +4,8 @@
 
 Staffelpreise und Mindestmengen je Produkt und Kanal für den MoonShine-Shop (`schilinskialexander/moonshine-shop`), MoonShine v5 / Laravel 13.
 
+![moonshine-tier-prices: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-tier-prices/main/docs/images/tier-prices.png)
+
 ## Funktionen
 
 - Je Produkt und Kanal (z. B. Onlineshop und Händlershop) eine Staffel „ab Menge → Stückpreis“.

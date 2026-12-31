@@ -4,6 +4,8 @@
 
 Tier prices and minimum quantities per product and channel for the MoonShine shop (`schilinskialexander/moonshine-shop`), MoonShine v5 / Laravel 13.
 
+![moonshine-tier-prices: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-tier-prices/main/docs/images/tier-prices.png)
+
 ## Features
 
 - Per product and channel (e.g. online shop and dealer shop) a tier list “from quantity → unit price”.

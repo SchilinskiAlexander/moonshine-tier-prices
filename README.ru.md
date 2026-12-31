@@ -4,6 +4,8 @@
 
 Оптовые цены (от количества) и минимальные количества для каждого товара и канала в магазине MoonShine (`schilinskialexander/moonshine-shop`), MoonShine v5 / Laravel 13.
 
+![moonshine-tier-prices: Снимок экрана 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-tier-prices/main/docs/images/tier-prices.png)
+
 ## Возможности
 
 - Для каждого товара и канала (например, интернет-магазин и магазин для дилеров) – шкала «от количества → цена за штуку».
